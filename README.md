@@ -60,10 +60,10 @@ Building [**Vantus**](https://vantus.fr), report-writing software for municipal 
 
 **Selected projects**
 - [ostrozky-open](https://github.com/Wasroy/ostrozky-open) — drone search & rescue simulator (PyBullet) and autonomous last-mile flight agent
-- [WattlessHackeurope](https://github.com/Wasroy/WattlessHackeurope) — HackEurope project
+- [Wattless](https://wattless.cloud) — turns datacenters into grid-balancing assets (aFRR); started at HackEurope · [repo](https://github.com/Wasroy/WattlessHackeurope)
 - [Projet_FMPAD](https://github.com/Wasroy/Projet_FMPAD) — opinion polarisation analysis (decision mathematics)
 
-[vantus.fr](https://vantus.fr)
+[vantus.fr](https://vantus.fr) · [LinkedIn](https://www.linkedin.com/in/william-miserolle/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasroy/Wasroy/output/github-snake-dark.svg" />
